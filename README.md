@@ -11,7 +11,7 @@ The three graded files:
 Support scripts: `run_experiments.py` (the 4 configurations with the unmodified Spartacus harness),
 `offline_task_eval.py` / `offline_content_eval.py` (LLM-free evaluation and threshold sweeps),
 `make_report.py` (tables and plots), `paths.py` (locates the provided folders). The report is
-`REPORT.pdf` (source: `REPORT.md`).
+`REPORT.pdf`.
 
 ## Layout
 
